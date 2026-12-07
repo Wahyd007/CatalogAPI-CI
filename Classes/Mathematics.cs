@@ -18,7 +18,7 @@
             else
             if (n == 0 || n == 1)
             {
-                return 1;     // corrigé 1 au lieu de n 
+                return n;     // corrigé 1 au lieu de n 
             }
             int result = 1;
             for (int i = 2; i <= n; i++) // corrigé  <=n
