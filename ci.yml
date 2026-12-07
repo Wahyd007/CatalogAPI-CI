@@ -61,7 +61,7 @@ uses: actions/checkout@v4
 - name: Setup .NET SDK
 uses: actions/setup-dotnet@v4
 with:
-dotnet-version: '10.0.x' # A Adapter
+dotnet-version: '8.0.x' # A Adapter
 - name: Restore dependencies
 run: dotnet restore
 - name: Build solution
