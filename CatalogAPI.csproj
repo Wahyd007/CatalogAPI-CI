@@ -18,6 +18,8 @@
 		<PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="8.0.23" />
 
 		<PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+		<Compile Remove="AppTests/**" />
+		<Compile Remove="IntegrationTests/**" />
 	</ItemGroup>
 
 </Project>
